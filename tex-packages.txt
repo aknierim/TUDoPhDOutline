@@ -3,7 +3,6 @@ babel-english
 booktabs
 csquotes
 enumitem
-expl3
 fira
 float
 fontawesome5
@@ -26,3 +25,6 @@ siunitx
 tabularray
 unicode-math
 xfrac
+xkeyval
+xpatch
+xstring
