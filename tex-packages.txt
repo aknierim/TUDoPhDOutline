@@ -3,10 +3,12 @@ babel-english
 booktabs
 csquotes
 enumitem
+epstopdf-pkg
 fira
 float
 fontawesome5
 fontspec
+hyperref
 koma-script
 latex
 latex-bin
@@ -20,6 +22,7 @@ mathtools
 mhchem
 microtype
 ncctools
+oberdiek
 placeins
 siunitx
 tabularray
