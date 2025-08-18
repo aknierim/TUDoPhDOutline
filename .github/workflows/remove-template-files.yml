@@ -1,0 +1,45 @@
+# inspired by:
+# https://github.com/JetBrains/intellij-platform-plugin-template/blob/main/.github/workflows/template-cleanup.yml
+# Adapted from:
+# https://github.com/pep-dortmund/toolbox-workshop-protocol-template/blob/main/.github/workflows/remove_template_files.yml
+name: Template Cleanup
+on:
+  push:
+    branches: [main]
+
+jobs:
+
+  # Run a cleaning process only if the workflow is triggered by the non-TUDoPhDOutline repository.
+  template-cleanup:
+    name: Template Cleanup
+    runs-on: ubuntu-latest
+    if: github.event.repository.name != 'TUDoPhDOutline'
+    permissions:
+      contents: write
+    steps:
+
+      # Check out the current repository
+      - name: Fetch Sources
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      # Cleanup project
+      - name: Cleanup
+        run: |
+          rm -rf .github
+
+      # Commit modified files
+      - name: Commit files
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add -A
+          git commit -m "Template cleanup"
+
+      # Push changes
+      - name: Push changes
+        uses: ad-m/github-push-action@master
+        with:
+          branch: main
+          github_token: ${{ secrets.GITHUB_TOKEN }}
