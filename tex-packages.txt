@@ -1,6 +1,5 @@
-amsmath
-amssymb
 babel
+babel-english
 booktabs
 csquotes
 enumitem
@@ -10,8 +9,6 @@ fira
 float
 fontawesome5
 fontspec
-graphicx
-hyperref
 koma-script
 latex
 latex-bin
