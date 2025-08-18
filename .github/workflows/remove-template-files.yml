@@ -27,6 +27,7 @@ jobs:
       # Cleanup project
       - name: Cleanup
         run: |
+          rm tex-packages.txt
           rm -rf .github
 
       # Commit modified files
