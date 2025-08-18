@@ -17,9 +17,6 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event.repository.name == 'TUDoPhDOutline'
 
-    env:
-      UV_SYSTEM_PYTHON: 1
-
     steps:
       - uses: actions/checkout@v5
         with:
