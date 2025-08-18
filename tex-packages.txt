@@ -3,6 +3,7 @@ babel-english
 booktabs
 csquotes
 enumitem
+expl3
 fira
 float
 fontawesome5
